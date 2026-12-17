@@ -1,0 +1,17 @@
+# Reflection
+
+Write five sentences. Be specific and honest. There are no wrong answers; the goal is to notice what you learned.
+
+1. **The part I am most proud of is… because…**
+
+2. **The hardest bug was… I found it by…**
+
+3. **Something I learned about CSS that I did not expect is…**
+
+4. **Something I learned about JavaScript that I did not expect is…**
+
+5. **If I had one more day, I would improve… because…**
+
+## Before and after
+
+Add your before screenshot and your after screenshot side by side. Under them, write one sentence about the biggest change.

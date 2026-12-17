@@ -1,0 +1,695 @@
+/* =========================================================
+   My Place on the Web — style.css
+   1.  Design tokens and reset
+   2.  Base typography and links
+   3.  Layout helpers
+   4.  Header and navigation
+   5.  Hero and page intro
+   6.  Buttons
+   7.  Cards
+   8.  Hobbies
+   9.  Contact page and form
+   10. Footer
+   11. Dark theme
+   12. Responsive polish
+   13. Accessibility helpers
+   ========================================================= */
+
+/* 1. Design tokens and reset */
+:root {
+  --ink: #14213d;
+  --ink-soft: #24324f;
+  --paper: #f7f4ee;
+  --paper-alt: #efe8dc;
+  --white: #ffffff;
+  --accent: #e76f51;
+  --accent-ink: #a8432c;
+  --accent-dark: #8f3823;
+  --muted: #5c677d;
+  --line: #ddd5c7;
+  --success: #2e7d5b;
+  --error: #c0392b;
+  --warning: #8f5300;
+  --shadow: 0 10px 30px rgba(20, 33, 61, 0.08);
+  --radius: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink);
+  background-color: var(--paper);
+}
+
+/* 2. Base typography and links */
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.15;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  letter-spacing: -0.02em;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--accent-dark);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul,
+ol {
+  padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+/* 3. Layout helpers */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.section {
+  padding: 4.5rem 0;
+}
+
+.section.alt {
+  background-color: var(--paper-alt);
+}
+
+.eyebrow {
+  margin: 0 0 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-ink);
+}
+
+.lead {
+  max-width: 60ch;
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* 4. Header and navigation */
+.site-header {
+  background-color: var(--ink);
+  color: var(--white);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.logo {
+  color: var(--white);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu > li {
+  margin: 0;
+}
+
+.menu a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: var(--accent);
+}
+
+.theme-toggle {
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  background-color: transparent;
+  color: var(--white);
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* 5. Hero and page intro */
+.hero {
+  padding: 5rem 0;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(231, 111, 81, 0.12), transparent 35%),
+    var(--paper);
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 420px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.portrait {
+  flex: 0 1 320px;
+  width: 320px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 8px solid var(--white);
+  box-shadow: var(--shadow);
+}
+
+.page-intro {
+  padding: 4rem 0 3rem;
+  background-color: var(--paper-alt);
+}
+
+/* 6. Buttons */
+.button {
+  display: inline-block;
+  padding: 0.8rem 1.35rem;
+  border: 2px solid var(--accent-ink);
+  border-radius: 999px;
+  background-color: var(--accent-ink);
+  color: var(--white);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.button:hover {
+  background-color: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.button.ghost {
+  background-color: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.button.ghost:hover {
+  background-color: var(--ink);
+  color: var(--white);
+}
+
+.button:focus-visible {
+  outline: 3px solid var(--accent-ink);
+  outline-offset: 3px;
+}
+
+.theme-toggle:focus-visible,
+.menu a:focus-visible,
+.footer-links a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* 7. Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  flex: 1 1 240px;
+  padding: 1.5rem;
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 14px rgba(20, 33, 61, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
+.card.featured {
+  border-top: 5px solid var(--accent);
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+/* 8. Footer */
+.site-footer {
+  padding: 2.5rem 0;
+  background-color: var(--ink);
+  color: var(--white);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-inner p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 0;
+}
+
+.footer-links a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+/* 9. Hobbies */
+.hobby {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 4.5rem;
+}
+
+.hobby:last-child {
+  margin-bottom: 0;
+}
+
+.hobby img {
+  flex: 1 1 280px;
+  width: 100%;
+  max-width: 440px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background-color: var(--white);
+}
+
+.hobby-text {
+  flex: 2 1 340px;
+}
+
+.hobby-text h2 {
+  margin-bottom: 0.75rem;
+}
+
+.hobby.reverse {
+  flex-direction: row-reverse;
+}
+
+/* 10. Contact page and form */
+.contact-grid {
+  display: flex;
+  align-items: flex-start;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.contact-info {
+  flex: 1 1 300px;
+}
+
+.contact-form-wrap {
+  flex: 1 1 420px;
+}
+
+.contact-links {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+.contact-links li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--line);
+  margin: 0;
+}
+
+.contact-label {
+  min-width: 7rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.contact-form {
+  margin-top: 1.5rem;
+}
+
+.field {
+  margin-bottom: 1.25rem;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 700;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background-color: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+
+.field input:focus,
+.field textarea:focus {
+  outline: 3px solid rgba(231, 111, 81, 0.25);
+  border-color: var(--accent-ink);
+}
+
+.field input.invalid,
+.field textarea.invalid {
+  border-color: var(--error);
+}
+
+.field input.valid,
+.field textarea.valid {
+  border-color: var(--success);
+}
+
+.error {
+  display: block;
+  min-height: 1.2em;
+  color: var(--error);
+  font-size: 0.9rem;
+}
+
+.field-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.char-count {
+  color: var(--muted);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.char-count.warn {
+  color: var(--warning);
+}
+
+.char-count.over {
+  color: var(--error);
+  font-weight: 700;
+}
+
+.form-message {
+  min-height: 1.5em;
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
+.form-message.success {
+  color: var(--success);
+}
+
+.form-message.error {
+  color: var(--error);
+}
+
+/* 11. Dark theme */
+body.dark {
+  background-color: #0f1720;
+  color: #e8edf2;
+}
+
+body.dark .site-header,
+body.dark .site-footer {
+  background-color: #0a1118;
+}
+
+body.dark .section.alt,
+body.dark .page-intro {
+  background-color: #131e27;
+}
+
+body.dark .hero {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(231, 111, 81, 0.18), transparent 35%),
+    #0f1720;
+}
+
+body.dark .card,
+body.dark .field input,
+body.dark .field textarea {
+  background-color: #17232e;
+  border-color: #2a3a47;
+  color: #e8edf2;
+}
+
+body.dark .lead,
+body.dark .note,
+body.dark .contact-label,
+body.dark .char-count {
+  color: #a9b7c6;
+}
+
+body.dark .eyebrow {
+  color: var(--accent);
+}
+
+body.dark .char-count.warn {
+  color: #f0b35a;
+}
+
+body.dark .field input:focus,
+body.dark .field textarea:focus {
+  border-color: var(--accent);
+  outline-color: rgba(231, 111, 81, 0.35);
+}
+
+body.dark .button:focus-visible {
+  outline-color: var(--accent);
+}
+
+body.dark .logo,
+body.dark .skip-link,
+body.dark .button {
+  color: var(--white);
+}
+
+body.dark .button.ghost {
+  color: #e8edf2;
+  border-color: #e8edf2;
+}
+
+body.dark .button.ghost:hover {
+  background-color: #e8edf2;
+  color: #0f1720;
+}
+
+body.dark .contact-links li {
+  border-color: #2a3a47;
+}
+
+body.dark .portrait,
+body.dark .hobby img {
+  border-color: #2a3a47;
+}
+
+body.dark a {
+  color: #ffb4a2;
+}
+
+body.dark .menu a,
+body.dark .footer-links a {
+  color: #e8edf2;
+}
+
+body.dark .menu a:hover,
+body.dark .menu a.active,
+body.dark .footer-links a:hover {
+  color: var(--accent);
+}
+
+body.dark .error,
+body.dark .char-count.over,
+body.dark .form-message.error {
+  color: #ff8f80;
+}
+
+body.dark .form-message.success {
+  color: #7dd3a8;
+}
+
+body.dark .field input.invalid,
+body.dark .field textarea.invalid {
+  border-color: #ff8f80;
+}
+
+body.dark .field input.valid,
+body.dark .field textarea.valid {
+  border-color: #7dd3a8;
+}
+
+/* 12. Responsive polish */
+@media (max-width: 640px) {
+  .section {
+    padding: 3rem 0;
+  }
+
+  .hero {
+    padding: 3rem 0;
+  }
+
+  .header-inner {
+    align-items: flex-start;
+  }
+
+  .portrait {
+    width: 220px;
+  }
+
+  .hobby {
+    margin-bottom: 3rem;
+  }
+}
+
+/* 13. Accessibility helpers */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  background-color: var(--accent-ink);
+  color: var(--white);
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

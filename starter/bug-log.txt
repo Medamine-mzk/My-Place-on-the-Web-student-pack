@@ -1,0 +1,17 @@
+# Bug Log
+
+Every bug you fix is evidence that you can debug. Fill this in as you go. Aim for at least three entries.
+
+| # | Date | Symptom | Cause | Fix | Lesson |
+|---|---|---|---|---|---|
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
+| 5 | | | | | |
+
+## Example
+
+| # | Date | Symptom | Cause | Fix | Lesson |
+|---|---|---|---|---|---|
+| 1 | Day 2 | The football image is broken | The file was named `football.svg`, but the HTML asked for `hobby-football.svg` | Renamed the file and reloaded | Check the exact file name before changing the code |

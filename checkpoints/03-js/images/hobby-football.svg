@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Football on a green pitch</title>
+  <rect width="800" height="600" fill="#2e7d5b"/>
+  <rect x="60" y="60" width="680" height="480" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.65"/>
+  <line x1="400" y1="60" x2="400" y2="540" stroke="#ffffff" stroke-width="6" opacity="0.65"/>
+  <circle cx="400" cy="300" r="90" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.65"/>
+  <ellipse cx="410" cy="455" rx="130" ry="24" fill="#14213d" opacity="0.18"/>
+  <circle cx="400" cy="330" r="105" fill="#ffffff" stroke="#14213d" stroke-width="6"/>
+  <polygon points="400,285 438,312 424,357 376,357 362,312" fill="#14213d"/>
+  <path d="M400 285 L400 225" stroke="#14213d" stroke-width="6"/>
+  <path d="M438 312 L492 295" stroke="#14213d" stroke-width="6"/>
+  <path d="M424 357 L452 410" stroke="#14213d" stroke-width="6"/>
+  <path d="M376 357 L348 410" stroke="#14213d" stroke-width="6"/>
+  <path d="M362 312 L308 295" stroke="#14213d" stroke-width="6"/>
+</svg>

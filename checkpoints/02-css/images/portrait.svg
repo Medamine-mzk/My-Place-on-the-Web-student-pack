@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title">
+  <title id="title">Illustrated portrait of Amira</title>
+  <rect width="600" height="600" fill="#efe7da"/>
+  <circle cx="300" cy="275" r="215" fill="#e3d6c5"/>
+  <path d="M120 600 Q130 430 300 430 Q470 430 480 600 Z" fill="#e76f51"/>
+  <rect x="268" y="350" width="64" height="110" rx="32" fill="#d99a74"/>
+  <path d="M175 275 Q175 130 300 130 Q425 130 425 275 Q410 210 365 195 Q332 185 300 185 Q268 185 235 195 Q190 210 175 275 Z" fill="#14213d"/>
+  <circle cx="300" cy="270" r="120" fill="#e8b48f"/>
+  <circle cx="180" cy="292" r="10" fill="#e76f51"/>
+  <circle cx="420" cy="292" r="10" fill="#e76f51"/>
+  <circle cx="260" cy="274" r="9" fill="#14213d"/>
+  <circle cx="340" cy="274" r="9" fill="#14213d"/>
+  <path d="M270 326 Q300 347 330 326" fill="none" stroke="#14213d" stroke-width="7" stroke-linecap="round"/>
+  <path d="M268 430 L300 470 L332 430" fill="none" stroke="#f7f4ee" stroke-width="10" stroke-linejoin="round"/>
+</svg>

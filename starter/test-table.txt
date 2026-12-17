@@ -1,0 +1,20 @@
+# Feature Test Table
+
+Run each test in the browser. Write what actually happened, then tick **Pass** only if it matches the expected result. If it fails, log it in `bug-log.txt`, fix it, and run the whole table again.
+
+| # | Test | Expected | Actual | Pass |
+|---|---|---|---|---|
+| 1 | Click the theme toggle on Home, then go to Hobbies | Dark theme remains | | ☐ |
+| 2 | Reload after choosing dark mode | Dark theme remains | | ☐ |
+| 3 | Type 260 characters in the message | Counter shows 260/300 and warning colour | | ☐ |
+| 4 | Type 301 characters | Counter shows 301/300 and over-limit colour | | ☐ |
+| 5 | Submit an empty form | Three separate errors; no page reload | | ☐ |
+| 6 | Email “amira” with a valid name and a valid message | Only the email error | | ☐ |
+| 7 | Valid name and email, message “short” | Only the message error | | ☐ |
+| 8 | Valid all fields | Success message; fields and counter reset | | ☐ |
+| 9 | Tab through the page | Focus visible on every link, button and field | | ☐ |
+| 10 | Set the window to 320px | No horizontal scroll; cards stack | | ☐ |
+
+## Regression note
+
+After fixing one bug, re-run the tests that were already passing. A fix in one place can break another. This is called a regression, and it is normal.

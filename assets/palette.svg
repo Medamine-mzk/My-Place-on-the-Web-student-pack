@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+  <title id="title">Three colour palettes for the project</title>
+  <desc id="desc">Ink and Terracotta, Forest and Clay, and Plum and Gold, each with four colours and hex codes.</desc>
+  <rect width="1000" height="580" fill="#f7f4ee"/>
+  <text x="50" y="62" font-family="Georgia, serif" font-size="32" font-weight="700" fill="#14213d">Choose one palette. Use it everywhere.</text>
+  <text x="50" y="94" font-family="Arial, sans-serif" font-size="17" fill="#5c677d">One dark colour, one accent, one light background, one muted text colour.</text>
+
+  <!-- Palette 1 -->
+  <text x="50" y="145" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#14213d">Ink &amp; Terracotta</text>
+  <rect x="50" y="165" width="260" height="70" rx="8" fill="#14213d"/>
+  <text x="66" y="207" font-family="Consolas, monospace" font-size="17" fill="#ffffff">#14213d</text>
+  <rect x="50" y="245" width="260" height="70" rx="8" fill="#e76f51"/>
+  <text x="66" y="287" font-family="Consolas, monospace" font-size="17" fill="#ffffff">#e76f51</text>
+  <rect x="50" y="325" width="260" height="70" rx="8" fill="#f7f4ee" stroke="#ddd5c7"/>
+  <text x="66" y="367" font-family="Consolas, monospace" font-size="17" fill="#14213d">#f7f4ee</text>
+  <rect x="50" y="405" width="260" height="70" rx="8" fill="#5c677d"/>
+  <text x="66" y="447" font-family="Consolas, monospace" font-size="17" fill="#ffffff">#5c677d</text>
+  <text x="50" y="510" font-family="Arial, sans-serif" font-size="14" fill="#5c677d">The project’s default palette.</text>
+
+  <!-- Palette 2 -->
+  <text x="370" y="145" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#14213d">Forest &amp; Clay</text>
+  <rect x="370" y="165" width="260" height="70" rx="8" fill="#1f3d2b"/>
+  <text x="386" y="207" font-family="Consolas, monospace" font-size="17" fill="#ffffff">#1f3d2b</text>
+  <rect x="370" y="245" width="260" height="70" rx="8" fill="#d97745"/>
+  <text x="386" y="287" font-family="Consolas, monospace" font-size="17" fill="#ffffff">#d97745</text>
+  <rect x="370" y="325" width="260" height="70" rx="8" fill="#f5f1e8" stroke="#ddd5c7"/>
+  <text x="386" y="367" font-family="Consolas, monospace" font-size="17" fill="#14213d">#f5f1e8</text>
+  <rect x="370" y="405" width="260" height="70" rx="8" fill="#5c6b5f"/>
+  <text x="386" y="447" font-family="Consolas, monospace" font-size="17" fill="#ffffff">#5c6b5f</text>
+  <text x="370" y="510" font-family="Arial, sans-serif" font-size="14" fill="#5c677d">Warmer, earthier, calmer.</text>
+
+  <!-- Palette 3 -->
+  <text x="690" y="145" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#14213d">Plum &amp; Gold</text>
+  <rect x="690" y="165" width="260" height="70" rx="8" fill="#3d2b4f"/>
+  <text x="706" y="207" font-family="Consolas, monospace" font-size="17" fill="#ffffff">#3d2b4f</text>
+  <rect x="690" y="245" width="260" height="70" rx="8" fill="#d4a373"/>
+  <text x="706" y="287" font-family="Consolas, monospace" font-size="17" fill="#ffffff">#d4a373</text>
+  <rect x="690" y="325" width="260" height="70" rx="8" fill="#faf7f2" stroke="#ddd5c7"/>
+  <text x="706" y="367" font-family="Consolas, monospace" font-size="17" fill="#14213d">#faf7f2</text>
+  <rect x="690" y="405" width="260" height="70" rx="8" fill="#6b5b7a"/>
+  <text x="706" y="447" font-family="Consolas, monospace" font-size="17" fill="#ffffff">#6b5b7a</text>
+  <text x="690" y="510" font-family="Arial, sans-serif" font-size="14" fill="#5c677d">More contrast, slightly richer.</text>
+
+  <rect x="50" y="540" width="900" height="28" rx="8" fill="#efe8dc"/>
+  <text x="500" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#14213d">Small text needs 4.5:1 contrast. The project uses #a8432c for text and buttons, and keeps #e76f51 for decorative accents.</text>
+</svg>

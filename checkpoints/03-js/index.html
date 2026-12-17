@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amira Ben Salah is a computer science student learning web development. This is her personal website.">
+  <title>Amira Ben Salah | Home</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Amira<span>.</span></a>
+
+      <nav aria-label="Main navigation">
+        <ul class="menu">
+          <li><a class="active" aria-current="page" href="index.html">Home</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="themeToggle" class="theme-toggle" type="button" aria-pressed="false">
+        Dark mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Computer science student &middot; Tunis</p>
+          <h1>I build simple, useful websites.</h1>
+          <p class="lead">
+            I'm Amira. I'm learning HTML, CSS and JavaScript by building real
+            projects &mdash; one small step at a time.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="hobbies.html">See my hobbies</a>
+            <a class="button ghost" href="contact.html">Contact me</a>
+          </div>
+        </div>
+
+        <img
+          class="portrait"
+          src="images/portrait.svg"
+          alt="Illustrated portrait of Amira, a computer science student"
+          width="320"
+          height="320"
+        >
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>About me</h2>
+        <p>
+          I study computer science at university in Tunis. I like problems that
+          can be tested, explained and improved &mdash; which is why the web suits me.
+        </p>
+        <p>
+          Outside class I play <strong>football</strong>, take photos around the
+          city, and cook for my family. This site is where those parts of my life
+          meet the code I am learning. My next goal is to make a page that feels
+          <em>genuinely useful</em> to a stranger.
+        </p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>What I'm learning</h2>
+        <div class="cards">
+          <article class="card">
+            <p class="eyebrow">Structure</p>
+            <h3>HTML</h3>
+            <p>
+              The meaning of every page. I use headings, lists, links and images
+              to make content easy to scan and understand.
+            </p>
+          </article>
+          <article class="card featured">
+            <p class="eyebrow">Presentation</p>
+            <h3>CSS</h3>
+            <p>
+              The look of the page. I am learning the box model, Flexbox, colour
+              and typography &mdash; and how to make it all readable.
+            </p>
+          </article>
+          <article class="card">
+            <p class="eyebrow">Behaviour</p>
+            <h3>JavaScript</h3>
+            <p>
+              The page's reactions. I use events, functions and CSS classes to
+              make the site respond to the person using it.
+            </p>
+          </article>
+        </div>
+        <p class="note">Currently learning, so this list will grow.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Amira Ben Salah. Built by hand.</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>

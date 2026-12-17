@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Camera with a large lens</title>
+  <rect width="800" height="600" fill="#efe8dc"/>
+  <circle cx="650" cy="120" r="150" fill="#e76f51" opacity="0.9"/>
+  <rect x="200" y="220" width="400" height="260" rx="32" fill="#14213d"/>
+  <rect x="250" y="185" width="300" height="70" rx="18" fill="#24324f"/>
+  <rect x="270" y="202" width="60" height="22" rx="6" fill="#e76f51"/>
+  <circle cx="400" cy="350" r="105" fill="#0f1720" stroke="#f7f4ee" stroke-width="8"/>
+  <circle cx="400" cy="350" r="70" fill="#24324f"/>
+  <circle cx="400" cy="350" r="42" fill="#0f1720"/>
+  <circle cx="372" cy="322" r="12" fill="#f7f4ee" opacity="0.8"/>
+  <rect x="530" y="245" width="40" height="28" rx="6" fill="#e76f51"/>
+  <path d="M200 300 C120 280 100 380 170 420" fill="none" stroke="#14213d" stroke-width="16" stroke-linecap="round"/>
+</svg>
